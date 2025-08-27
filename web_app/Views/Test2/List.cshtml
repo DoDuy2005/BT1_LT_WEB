@@ -1,0 +1,12 @@
+﻿@model List<string>
+@{
+    ViewData["Title"] = "Product - List";
+}
+<h1>Danh sách sản phẩm</h1>
+<ul>
+    @foreach (var p in Model)
+    {
+        <li>@p</li>
+    }
+</ul>
+<a href="/Test2/Detail/1">Chi tiết sản phẩm 1</a>
